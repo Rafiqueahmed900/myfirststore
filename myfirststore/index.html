@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rBay | Billionaire Tier Luxury E-commerce</title>
+    <meta name="description" content="Exquisite luxury and 2050 futuristic technology. Experience silent luxury with rBay.Store." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#0A0A0A', // Piano Black
+              accent: '#D4AF37',  // Radiant Gold
+              slate: {
+                DEFAULT: '#A0A0A0', // Slate Grey
+                50: '#F5F5F5',
+                100: '#E5E5E5',
+                900: '#0F0F0F',
+                950: '#0A0A0A',
+              },
+              luxury: {
+                black: '#0A0A0A',
+                gold: '#D4AF37',
+                slate: '#A0A0A0',
+                white: '#F5F5F5'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Montserrat', 'sans-serif'],
+            },
+            boxShadow: {
+              'premium': '0 10px 40px -10px rgba(0, 0, 0, 0.5)',
+              'gold-glow': '0 0 25px rgba(212, 175, 55, 0.25)',
+              'luxury-hover': '0 30px 60px -12px rgba(0, 0, 0, 0.8)',
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;700;900&display=swap" rel="stylesheet">
+    <style>
+      body { 
+        font-family: 'Inter', sans-serif;
+        background-color: #0A0A0A;
+        color: #A0A0A0;
+      }
+      h1, h2, h3, h4, .heading-font {
+        font-family: 'Montserrat', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      
+      /* Smooth transitions for all elements */
+      * { transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom": "https://esm.sh/react-dom@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
